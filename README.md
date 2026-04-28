@@ -1,1 +1,1 @@
-# organic-semiconductor-absorption-simulation
+# Organic-semiconductor-absorption-simulation
